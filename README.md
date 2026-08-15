@@ -4,7 +4,7 @@ A motion, light, and temperature-aware home automation controller with automatic
 
 ![status](https://img.shields.io/badge/status-active-brightgreen) ![python](https://img.shields.io/badge/python-3.9+-blue) ![flask](https://img.shields.io/badge/flask-simulation-black) ![arduino](https://img.shields.io/badge/arduino-C%2FC%2B%2B-00979D) ![render](https://img.shields.io/badge/deployed-render-46E3B7)
 
-**🔴 Live demo:** *(add your Render URL here after deploying)*
+**🔴 Live demo:** *(https://smart-home-controller-embedded-system.onrender.com)*
 
 ---
 
