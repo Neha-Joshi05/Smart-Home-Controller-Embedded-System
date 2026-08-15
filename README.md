@@ -123,6 +123,7 @@ Smart-Home-Controller-Embedded-System/
 
 ## 🧪 Test Scenarios
 
+```
 | Scenario | Input | Expected Output |
 |---|---|---|
 | Bright room, no motion | light=80%, motion=off | Light OFF |
@@ -131,20 +132,7 @@ Smart-Home-Controller-Embedded-System/
 | Normal temperature | temp=22°C | Fan OFF |
 | Security armed + motion | security=on, motion=trigger | Alarm + red LED + "INTRUDER ALERT" |
 | Manual override | manual=on, light=on | Light ON regardless of sensors |
-
-## 🎓 Interview Q&A
-
-**Q: Explain your project.**
-A: It's an embedded smart home controller that reads motion (PIR), brightness (LDR), and temperature (DHT11) to automatically control a light and fan. It also supports a security mode that triggers an alarm on motion, and a manual override so the user can always take direct control. I implemented it with a clear priority order — security overrides everything, manual overrides automatic — and validated the exact same logic in both real Arduino firmware and a live simulation dashboard.
-
-**Q: Why does security override manual control?**
-A: Safety-critical logic should never be silently disabled by a convenience feature. If someone left manual mode on, an actual intrusion should still trigger the alarm.
-
-**Q: How do you prevent the fan from rapidly switching near the threshold?**
-A: Hysteresis — the fan turns ON above 28°C but only turns OFF below 26°C, creating a dead zone so it doesn't chatter on borderline temperatures.
-
-**Q: What would you improve for production?**
-A: Add ESP32 Wi-Fi connectivity for a mobile dashboard, MQTT for real-time cloud sync, scheduling/automation rules, and proper relay isolation for mains-voltage appliances instead of simulated LED loads.
-
----
-*Mentored by Umesh Yadav.*
+```
+👤 Author
+NEHA JOSHI 
+[GitHub] https://github.com/Neha-Joshi05/Smart-Home-Controller-Embedded-System.git | [LinkedIn] https://www.linkedin.com/in/neha-joshi-0851a2322?utm_source=share_via&utm_content=profile&utm_medium=member_android
